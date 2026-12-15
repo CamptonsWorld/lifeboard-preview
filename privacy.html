@@ -49,6 +49,7 @@
       <li>Everything you put in Lifeboard is saved in your own browser, on your own device.</li>
       <li>If you connect Google Calendar, Lifeboard reads your calendars (read-only) only to show your events on your board. It never changes your calendar.</li>
       <li>Nothing is sent to any Lifeboard server, sold, shared, used for ads or used to train AI.</li>
+      <li>If you invite an AI, a summary of your board goes only to the AI you chose, and never includes your Google Calendar events.</li>
     </ul>
   </div>
 
@@ -67,6 +68,14 @@
   <h2>Todoist (optional)</h2>
   <p>If you connect Todoist, you paste your personal Todoist API token. It is kept in your browser and sent only to Todoist (<code>api.todoist.com</code>) to read your tasks and to send back the changes you make on the board, such as ticking a task off.</p>
 
+  <h2>Inviting an AI (optional)</h2>
+  <p>Lens, the assistant, works on simple rules inside your browser with no AI. You can invite one for questions the rules can't answer, in two ways:</p>
+  <ul>
+    <li><b>Claude, with your own key:</b> you paste an Anthropic API key. It is kept in your browser and sent only to Anthropic (<code>api.anthropic.com</code>). When you ask Lens something its rules can't answer, your message and a short summary of your board (tasks, habits, goals, recent journal lines, ideas, notes and events you made in Lifeboard) are sent to Anthropic so Claude can answer. Anthropic handles that data under its own terms and <a href="https://www.anthropic.com/legal/privacy">privacy policy</a>, and bills your Anthropic account. Remove Claude in Settings, AI, and the key is deleted from your browser.</li>
+    <li><b>Any other AI, by copy and paste:</b> Lifeboard copies a prompt with the same summary to your clipboard. Nothing is sent unless you paste it into a chatbot yourself.</li>
+  </ul>
+  <p>Changes an AI suggests are shown as a plan, and nothing on your board changes until you approve it. <b>Google Calendar events are never included</b> in what is sent to or copied for an AI.</p>
+
   <h2>Other services Lifeboard talks to</h2>
   <ul>
     <li><b>Weather:</b> if you enter a city, its name is sent to <a href="https://open-meteo.com/">Open-Meteo</a> to find the weather. No account or other detail is sent.</li>
@@ -79,7 +88,7 @@
   <ul>
     <li><b>Disconnect a service:</b> Settings, Connections, then Disconnect. For Google this also revokes Lifeboard's access and takes your Google events off the board.</li>
     <li><b>Remove Google's permission at any time:</b> <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</li>
-    <li><b>Erase everything:</b> Settings, About, then Erase everything on this device. Clearing this site's data in your browser does the same.</li>
+    <li><b>Erase everything:</b> Settings, About, then Start over. It offers a backup first, then erases everything on this device, including connections and any AI key. Clearing this site's data in your browser does the same.</li>
   </ul>
   <p>Data stays in your browser until you remove it in one of these ways. Because nothing is stored on a Lifeboard server, there is nothing else to delete.</p>
 
