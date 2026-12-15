@@ -8,8 +8,8 @@
 
 <p align="center">
   <img alt="Runs in your browser" src="https://img.shields.io/badge/runs_in-your_browser-60a5fa?style=flat-square">
-  <img alt="Sample data" src="https://img.shields.io/badge/data-sample_only-4ade80?style=flat-square">
-  <img alt="Nothing leaves your browser" src="https://img.shields.io/badge/nothing_leaves-your_browser-2dd4bf?style=flat-square">
+  <img alt="Bring your own data" src="https://img.shields.io/badge/data-bring_your_own-4ade80?style=flat-square">
+  <img alt="Stays in your browser" src="https://img.shields.io/badge/stays_in-your_browser-2dd4bf?style=flat-square">
   <a href="https://github.com/CamptonsWorld/lifeboard-preview/deployments"><img alt="Pages" src="https://img.shields.io/github/deployments/CamptonsWorld/lifeboard-preview/github-pages?label=pages&style=flat-square"></a>
 </p>
 
@@ -17,9 +17,12 @@
 
 **Your whole life on one calm board.** Tasks, calendar, habits, goals, journal, water and focus on one
 board you can move, resize, recolour and restyle, with living wallpapers that breathe. This is the
-real board running on a made-up sample week, so you can poke at everything:
+real board running in your browser. It starts empty: add things by hand, connect your own Todoist
+(two-way) or Google Calendar (read-only), or import .ics, .csv or .md files.
 
 **→ https://camptonsworld.github.io/lifeboard-preview/**
+
+Example boards, filled in:
 
 | Dark, Twilight look | Light, Snow day look |
 |---|---|
@@ -33,10 +36,11 @@ real board running on a made-up sample week, so you can poke at everything:
 
 - Press **E** to rearrange the board: drag cards, resize from the corner, add widgets.
 - Open **Settings → Studio** and pick a look, or hit **Shuffle**.
-- Tick a habit or finish a task for a small burst of confetti.
+- Add a task or a habit, then tick it for a small burst of confetti.
+- Bring your life in: connect Todoist or import a calendar file from the sidebar.
 - Press **Ctrl+K** for everything else, or **Z** for zen mode.
 
-Nothing you do here leaves your browser. Use **Settings → About → Reset sample data** to start over.
+Everything stays in your browser, apart from the services you choose to connect. Use **Settings → About → Erase everything on this device** to start over.
 
 ## About this repo
 
